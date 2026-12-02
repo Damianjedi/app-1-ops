@@ -2,10 +2,10 @@ pipeline {
     agent any
 
     stages {
-        stage('Odprawa') {
+        stage('Odprawa do pobrania') {
             steps {
                 powershell './steam/odprawa.ps1'
-                archiveArtifacts artifacts: 'odprawa.txt', fingerprint: true
+                archiveArtifacts artifacts: 'odprawa.txt'
             }
         }
     }
